@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Env / secrets
+.env
+*.pem
+
+# Node
+node_modules/
+frontend/dist/
+
+# ML artifacts (do NOT commit datasets or weights)
+ml/data/
+*.pt
+*.bin
+*.safetensors
+*.joblib
+*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# SQLite files from local runs / CI
+*.db
+ml/artifacts/*
+!ml/artifacts/.gitkeep

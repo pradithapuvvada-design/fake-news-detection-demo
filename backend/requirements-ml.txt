@@ -1,0 +1,4 @@
+# Installed only when INSTALL_ML=true (large downloads). Needed for RoBERTa + SHAP.
+torch>=2.2
+transformers>=4.40
+shap>=0.45
