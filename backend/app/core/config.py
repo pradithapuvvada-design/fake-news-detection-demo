@@ -32,7 +32,7 @@ class Settings(BaseSettings):
     weight_domain: float = 0.15
 
     # Limits and jobs
-    guest_rate_limit_per_hour: int = 5  # FR-007
+    guest_rate_limit_per_hour: int = 50  # FR-007
     trust_proxy_headers: bool = False  # True behind nginx/a load balancer (reads X-Forwarded-For)
     run_jobs_inline: bool = False  # True -> run analysis in the API process (no Celery needed)
     # Even when False, the API falls back to in-process jobs if Redis/Celery is unreachable (see api/analyze.py).
