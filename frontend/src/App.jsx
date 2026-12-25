@@ -40,7 +40,7 @@ export default function App() {
   return (
     <>
       <nav className="topbar" aria-label="Main">
-        <span className="brand">Fake News Detector</span>
+        <span className="brand">TruthLens <span className="brand-subtitle">News credibility checker</span></span>
         <div className="navlinks">
           {nav.map((n) => (
             <button key={n.id} className={view === n.id ? "navlink active" : "navlink"} aria-current={view === n.id ? "page" : undefined}

@@ -52,7 +52,7 @@ export default function Analyze({ user, onRequireLogin }) {
 
   return (
     <>
-      <header>
+      <header className="analyze-intro">
         <h1>Check a news story</h1>
         <p className="muted">Paste a story, a headline or a link to see how credible it looks and why.</p>
         {!user && (
@@ -62,6 +62,7 @@ export default function Analyze({ user, onRequireLogin }) {
         )}
       </header>
 
+      <section className="analyzer-panel" aria-label="News analysis form">
       <div role="tablist" aria-label="Input type" className="tabs">
         {TABS.map((t) => (
           <button
@@ -95,6 +96,7 @@ export default function Analyze({ user, onRequireLogin }) {
       </button>
       {busy && job && PROGRESS[job.status] && <p className="muted" role="status">{PROGRESS[job.status]}</p>}
 
+      </section>
       {shown && (
         <Result
           result={shown}
